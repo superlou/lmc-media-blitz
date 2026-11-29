@@ -206,7 +206,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "A"
-			(at -12.192 9.906 0)
+			(at -11.938 11.176 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -296,6 +296,30 @@
 			)
 			(polyline
 				(pts
+					(xy -5.08 1.524) (xy -5.08 1.016)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -5.08 1.27) (xy -5.588 1.27) (xy -5.588 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy -5.08 -1.27) (xy -4.064 -1.27)
 				)
 				(stroke
@@ -332,6 +356,54 @@
 			)
 			(polyline
 				(pts
+					(xy -4.572 2.032) (xy -4.826 2.032)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -4.572 2.032) (xy -4.826 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -4.572 2.032) (xy -4.572 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -4.572 1.524) (xy -4.572 1.016) (xy -5.08 1.27) (xy -4.572 1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy -4.572 -1.016) (xy -4.572 -1.27)
 				)
 				(stroke
@@ -344,7 +416,7 @@
 			)
 			(polyline
 				(pts
-					(xy -4.318 0) (xy -4.064 0)
+					(xy -4.318 0) (xy -3.556 0)
 				)
 				(stroke
 					(width 0)
@@ -380,7 +452,19 @@
 			)
 			(polyline
 				(pts
-					(xy -3.81 8.89) (xy -12.7 8.89) (xy -12.7 -12.7) (xy 12.7 -12.7) (xy 12.7 8.89) (xy 3.81 8.89)
+					(xy -3.81 10.16) (xy -12.7 10.16) (xy -12.7 -12.7) (xy 12.7 -12.7) (xy 12.7 10.16) (xy 3.81 10.16)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.81 0) (xy -3.81 1.27) (xy -4.572 1.27)
 				)
 				(stroke
 					(width 0)
@@ -450,30 +534,6 @@
 			)
 			(polyline
 				(pts
-					(xy 5.08 7.874) (xy 5.08 7.366) (xy 5.588 7.62) (xy 5.08 7.874)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 5.08 7.62) (xy 3.81 7.62)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
 					(xy 5.334 -5.08) (xy 6.096 -5.08)
 				)
 				(stroke
@@ -486,7 +546,7 @@
 			)
 			(polyline
 				(pts
-					(xy 5.588 7.874) (xy 5.588 7.366)
+					(xy 6.35 7.62) (xy 3.81 7.62)
 				)
 				(stroke
 					(width 0)
@@ -498,7 +558,7 @@
 			)
 			(polyline
 				(pts
-					(xy 6.858 7.62) (xy 5.588 7.62)
+					(xy 7.62 5.08) (xy 3.81 5.08)
 				)
 				(stroke
 					(width 0)
@@ -511,7 +571,7 @@
 		)
 		(symbol "ESP32-C3-SUPERMINI_1_1"
 			(rectangle
-				(start -12.7 8.89)
+				(start -12.7 10.16)
 				(end 12.7 -12.7)
 				(stroke
 					(width -0.0001)
@@ -522,8 +582,8 @@
 				)
 			)
 			(rectangle
-				(start -3.81 10.16)
-				(end 3.81 3.81)
+				(start -3.81 10.922)
+				(end 3.81 4.572)
 				(stroke
 					(width 0)
 					(type solid)
@@ -532,8 +592,33 @@
 					(type background)
 				)
 			)
+			(rectangle
+				(start -3.81 -10.16)
+				(end 3.81 -12.192)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.556 -11.938) (xy -2.794 -11.938) (xy -2.794 -10.414) (xy -1.778 -10.414) (xy -1.778 -11.938)
+					(xy -0.762 -11.938) (xy -0.762 -10.414) (xy 0.254 -10.414) (xy 0.254 -11.938) (xy 1.27 -11.938)
+					(xy 1.27 -10.414) (xy 2.286 -10.414) (xy 2.286 -11.938) (xy 3.302 -11.938) (xy 3.302 -10.16)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(text "3V3"
-				(at -3.048 0 0)
+				(at -2.54 0 0)
 				(effects
 					(font
 						(size 0.508 0.508)
@@ -557,7 +642,7 @@
 				)
 			)
 			(text "USB-C"
-				(at 0 6.858 0)
+				(at 0 7.62 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2196,6 +2281,307 @@
 				)
 				(fill
 					(type background)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "RC522"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "A"
+			(at 1.016 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "RC522_1_1"
+			(rectangle
+				(start 0 2.54)
+				(end 15.24 -30.48)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(arc
+				(start 6.35 -10.16)
+				(mid 10.16 -8.5818)
+				(end 13.97 -10.16)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 8.89 -12.7)
+				(mid 10.16 -12.1739)
+				(end 11.43 -12.7)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 12.7 -16.5098)
+				(mid 10.16 -17.5619)
+				(end 7.62 -16.5098)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 7.62 -11.43)
+				(mid 10.16 -10.3779)
+				(end 12.7 -11.43)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 10.16 -13.97)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 11.43 -15.2398)
+				(mid 10.16 -15.7659)
+				(end 8.89 -15.2398)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 13.97 -17.7798)
+				(mid 10.16 -19.358)
+				(end 6.35 -17.7798)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin bidirectional line
+				(at -2.54 0 0)
+				(length 2.54)
+				(name "~{SS}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -2.54 -2.54 0)
+				(length 2.54)
+				(name "SCK"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -2.54 -5.08 0)
+				(length 2.54)
+				(name "MOSI"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at -2.54 -7.62 0)
+				(length 2.54)
+				(name "MISO"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at -2.54 -17.78 0)
+				(length 2.54)
+				(name "IRQ"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -2.54 -27.94 0)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -2.54 -12.7 0)
+				(length 2.54)
+				(name "~{RST}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -2.54 -22.86 0)
+				(length 2.54)
+				(name "3.3V"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
 				)
 			)
 		)

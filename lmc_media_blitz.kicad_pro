@@ -698,21 +698,13 @@
         "uuid": "b87eb037-3127-4116-a225-5eb939725614"
       }
     ],
-    "used_designators": "#PWR49,A1",
+    "used_designators": "#PWR6-7,#PWR10,#PWR19,#PWR32,#PWR34,#PWR49-51,#PWR62-88,A1-2,C7,C32-37,C39-44,D1-7,Q3-4,R7-11,SW1-2,U15",
     "variants": []
   },
   "sheets": [
     [
       "b87eb037-3127-4116-a225-5eb939725614",
       "lmc_media_blitz"
-    ],
-    [
-      "fa7871a6-f26c-496a-b2cd-c50953503e39",
-      "LEDs"
-    ],
-    [
-      "1dee4cad-e641-4e05-a4e5-3096da974ea0",
-      "NFC"
     ]
   ],
   "text_variables": {},
