@@ -4479,6 +4479,16 @@
 	)
 	(wire
 		(pts
+			(xy 119.38 93.98) (xy 129.54 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c2ca9f8-4b46-4e5a-bdb7-cea82376cb84")
+	)
+	(wire
+		(pts
 			(xy 143.51 35.56) (xy 143.51 38.1)
 		)
 		(stroke
@@ -4656,6 +4666,16 @@
 			(type default)
 		)
 		(uuid "5f3cb766-2fc2-4168-9b89-5b6e39dc4fee")
+	)
+	(wire
+		(pts
+			(xy 36.83 104.14) (xy 48.26 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "605aaeb8-bac9-49ba-9ab5-91e31151aca9")
 	)
 	(wire
 		(pts
@@ -5327,6 +5347,16 @@
 		)
 		(uuid "161adab3-1f56-40bd-b7a0-9118847492ef")
 	)
+	(label "IRQ"
+		(at 48.26 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "181e413e-fe8a-4a9f-94ad-90de1a7b2150")
+	)
 	(label "FSPICS0"
 		(at 78.74 99.06 0)
 		(effects
@@ -5416,6 +5446,16 @@
 			(justify right bottom)
 		)
 		(uuid "e8bfd8c3-6ae9-4fef-92d4-35fb9ffdd065")
+	)
+	(label "IRQ"
+		(at 129.54 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "eb3c2609-ffb7-4043-a64e-7556a32eb1ee")
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
@@ -6224,7 +6264,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "10603df1-901d-499a-aae1-7aa5d81be3a1")
 		(property "Reference" "#PWR050"
 			(at 116.84 91.44 0)
@@ -6238,7 +6277,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 124.46 91.4399 90)
+			(at 122.682 90.678 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
