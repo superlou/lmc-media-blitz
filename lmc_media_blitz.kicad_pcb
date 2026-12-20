@@ -297,15 +297,15 @@
 			(uuid "7a1db64f-1b7b-4b41-a4e3-b5e4469532d3")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${KIPRJMOD}/footprints.pretty/RMCF0805_stp.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -1.016 0.635 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -636,7 +636,7 @@
 			(uuid "10b21de0-7843-487a-8ac6-84cd2472f181")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm.step"
+		(model "${KIPRJMOD}/footprints.pretty/STP_WURTH-ICLED.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -644,7 +644,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -180)
 			)
 		)
 	)
@@ -1062,7 +1062,7 @@
 			(uuid "e12d9193-1835-4413-b6f3-4c04760da349")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/footprints.pretty/CAP_0805_B_WAL.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1247,15 +1247,15 @@
 			(uuid "9a000a7a-e0bc-4a3c-b01f-aebe6e0b5dca")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${KIPRJMOD}/footprints.pretty/RMCF0805_stp.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -1.016 0.635 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -1774,7 +1774,7 @@
 			(uuid "db13eddd-7b3d-463b-a2db-6cf86cf271c5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/footprints.pretty/CAP_0805_B_WAL.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1793,7 +1793,7 @@
 		(descr "SMD Tactile Switch, http://www.helloxkb.com/public/images/pdf/TS-1187A-X-X-X.pdf")
 		(tags "SPST Tactile Switch")
 		(property "Reference" "SW2"
-			(at -4.572 0 180)
+			(at -4.572 0 0)
 			(layer "F.SilkS")
 			(uuid "074bdf14-c497-4a29-8e0f-a6b5e3b40a63")
 			(effects
@@ -2305,7 +2305,7 @@
 			(uuid "766fc6c4-f9f9-40f7-88d4-446ac1370d9e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_Push_1P1T_XKB_TS-1187A.step"
+		(model "${KIPRJMOD}/footprints.pretty/TS-1187A.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2324,7 +2324,7 @@
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q3"
-			(at -3.048 0 180)
+			(at -3.048 0 0)
 			(layer "F.SilkS")
 			(uuid "e3cb5532-2859-4f75-ae52-0ae11fbf72c2")
 			(effects
@@ -2752,7 +2752,7 @@
 			(uuid "065c6920-6cc1-4327-aea3-9531406b6a90")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+		(model "${KIPRJMOD}/footprints.pretty/SOT-23-3L_AOS.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2760,7 +2760,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 90)
 			)
 		)
 	)
@@ -2961,9 +2961,9 @@
 			(uuid "1ca6ae04-904d-4408-846d-21de7eb2352f")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/library/step/snapeda/82.STEP"
+		(model "${KIPRJMOD}/footprints.pretty/Keystone82.STEP"
 			(offset
-				(xyz 3.75 0 0)
+				(xyz 3.81 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -3400,7 +3400,7 @@
 			(uuid "de957e84-d12a-469f-8e09-579f0f05ed0b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm.step"
+		(model "${KIPRJMOD}/footprints.pretty/STP_WURTH-ICLED.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3408,7 +3408,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -180)
 			)
 		)
 	)
@@ -3585,15 +3585,15 @@
 			(uuid "d5892313-3a35-4f06-98b0-8e445574dd82")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${KIPRJMOD}/footprints.pretty/RMCF0805_stp.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -1.016 0.635 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -3924,7 +3924,7 @@
 			(uuid "01d6252c-7175-4a2c-a025-e2ea398c5079")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm.step"
+		(model "${KIPRJMOD}/footprints.pretty/STP_WURTH-ICLED.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3932,7 +3932,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -180)
 			)
 		)
 	)
@@ -4121,15 +4121,15 @@
 			(uuid "ccb3a4d9-eda2-4fa3-8e0c-5c5211739f78")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${KIPRJMOD}/footprints.pretty/RMCF0805_stp.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -1.016 0.635 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -4449,7 +4449,7 @@
 			(uuid "df1049ad-c1f5-4410-a9cd-394f3b92e186")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/footprints.pretty/CAP_0805_B_WAL.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4858,7 +4858,7 @@
 			(uuid "0b2d2b22-cbeb-4c0b-816d-5833d77215f0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+		(model "${KIPRJMOD}/footprints.pretty/SOT-23-3L_AOS.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4866,7 +4866,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 90)
 			)
 		)
 	)
@@ -5069,7 +5069,7 @@
 			(uuid "1a6047c0-19b4-47c5-b56e-e1cd058157b7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/footprints.pretty/CAP_0805_B_WAL.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5280,7 +5280,7 @@
 			(uuid "0efa2dee-38de-4c8d-8855-7523267a0226")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/footprints.pretty/CAP_0805_B_WAL.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5489,9 +5489,9 @@
 			(uuid "bb04595c-db3a-4e05-a1e3-aa61f933e533")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/library/step/snapeda/82.STEP"
+		(model "${KIPRJMOD}/footprints.pretty/Keystone82.STEP"
 			(offset
-				(xyz 3.75 0 0)
+				(xyz 3.81 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -5936,7 +5936,7 @@
 			(uuid "61d382e2-51bc-4762-bc69-b18090f8feb1")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/footprints.pretty/CAP_0805_B_WAL.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6147,7 +6147,7 @@
 			(uuid "f2856bc9-babe-4f65-b084-37e8b9805efc")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/footprints.pretty/CAP_0805_B_WAL.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6358,7 +6358,7 @@
 			(uuid "3324a028-6d24-460c-a1d0-e7ee7bfd8201")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/footprints.pretty/CAP_0805_B_WAL.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6682,7 +6682,7 @@
 			(uuid "8485960a-c31f-4f70-bc6a-069ca535ea5c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-363_SC-70-6.step"
+		(model "${KIPRJMOD}/footprints.pretty/TI-SC70-6.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6893,7 +6893,7 @@
 			(uuid "e2377568-0d32-4e48-ac96-d7486156d9a8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/footprints.pretty/CAP_0805_B_WAL.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7103,7 +7103,7 @@
 			(uuid "e7fccfcf-05cc-4ad1-b9d1-8f4edaf710ee")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/footprints.pretty/CAP_0805_B_WAL.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7122,7 +7122,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R13"
-			(at -2.54 0.508 180)
+			(at -2.54 0.508 0)
 			(layer "F.SilkS")
 			(uuid "1a54b521-3c87-44f3-8dfc-284216d64767")
 			(effects
@@ -7300,15 +7300,15 @@
 			(uuid "63e8f34c-7a5b-4655-a441-3d508c9d3b09")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${KIPRJMOD}/footprints.pretty/RMCF0805_stp.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -1.016 0.635 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -7621,15 +7621,15 @@
 			(uuid "f644c100-e447-42ef-8a97-66f4b002c17f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${KIPRJMOD}/footprints.pretty/RMCF0805_stp.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -1.016 0.635 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -7818,15 +7818,15 @@
 			(uuid "c141cf28-59af-4671-a28e-c570216ae013")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${KIPRJMOD}/footprints.pretty/RMCF0805_stp.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -1.016 0.635 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -7837,7 +7837,7 @@
 		(descr "SMD Tactile Switch, http://www.helloxkb.com/public/images/pdf/TS-1187A-X-X-X.pdf")
 		(tags "SPST Tactile Switch")
 		(property "Reference" "SW1"
-			(at -4.572 0 180)
+			(at -4.572 0 0)
 			(layer "F.SilkS")
 			(uuid "dee2095f-909c-48d3-abce-087b55968e99")
 			(effects
@@ -8349,7 +8349,7 @@
 			(uuid "b13c7b0d-018a-4976-89f3-a56e26a2c2d4")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_Push_1P1T_XKB_TS-1187A.step"
+		(model "${KIPRJMOD}/footprints.pretty/TS-1187A.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8560,7 +8560,7 @@
 			(uuid "976aeb4c-f872-4f00-ab1e-4071fca2e939")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/footprints.pretty/CAP_0805_B_WAL.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8879,7 +8879,7 @@
 			(uuid "657c1d54-d414-49cc-9554-91c8744951f3")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
+		(model "${KIPRJMOD}/footprints.pretty/CR_SOD-323_HOT.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8896,7 +8896,7 @@
 		(uuid "be022de1-e12e-474e-b01f-4e26e93f046b")
 		(at 181.356 132.588)
 		(property "Reference" "A2"
-			(at -55.88 -22.86 0)
+			(at -6.604 -22.86 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "8383f165-d075-4a67-9f28-e4ceaab48a2a")
@@ -9557,7 +9557,7 @@
 			(uuid "fc3a45e5-0fde-4517-8c4f-937295b96878")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm.step"
+		(model "${KIPRJMOD}/footprints.pretty/STP_WURTH-ICLED.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9565,7 +9565,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -180)
 			)
 		)
 	)
@@ -9742,15 +9742,15 @@
 			(uuid "35b427b5-e2c3-4de4-8988-c930ee3e9637")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${KIPRJMOD}/footprints.pretty/RMCF0805_stp.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz -1.016 0.635 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -9953,7 +9953,7 @@
 			(uuid "4020dc05-4cd1-4c77-925a-488c5ed1803e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/footprints.pretty/CAP_0805_B_WAL.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10181,7 +10181,7 @@
 			(uuid "b34b7114-fd8f-4112-b6e4-8c1a4c783969")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/footprints.pretty/CAP_0805_B_WAL.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10520,7 +10520,7 @@
 			(uuid "1c49dc97-9570-4def-a78d-981d842b8555")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm.step"
+		(model "${KIPRJMOD}/footprints.pretty/STP_WURTH-ICLED.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10528,7 +10528,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -180)
 			)
 		)
 	)
@@ -10731,7 +10731,7 @@
 			(uuid "49624249-6dcf-4959-8d88-57a045953eab")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/footprints.pretty/CAP_0805_B_WAL.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10750,7 +10750,7 @@
 		(descr "SOD-323")
 		(tags "SOD-323")
 		(property "Reference" "D1"
-			(at -2.667 -0.127 180)
+			(at -2.667 -0.127 0)
 			(layer "F.SilkS")
 			(uuid "4f30b415-e93e-48c9-a0a5-9773de14a723")
 			(effects
@@ -11050,7 +11050,7 @@
 			(uuid "420b67a5-7974-41ac-955a-51c159b30182")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
+		(model "${KIPRJMOD}/footprints.pretty/CR_SOD-323_HOT.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11261,7 +11261,7 @@
 			(uuid "79c0f5e1-7cb5-409d-a1da-a5d8192a2617")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/footprints.pretty/CAP_0805_B_WAL.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11472,7 +11472,7 @@
 			(uuid "08f7f2ec-7348-43e7-b08e-dc88a722af07")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${KIPRJMOD}/footprints.pretty/CAP_0805_B_WAL.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17149,10 +17149,6 @@
 				(xy 117.373888 39.624) (xy 186.410112 39.624)
 			)
 		)
-	)
-	(group ""
-		(uuid "d88052f5-bbdd-4557-8655-c5bfed21899f")
-		(members "416ad7f8-b4f6-46a3-986b-6da21e7f0b59" "6afccdc3-c584-4c92-a5e9-2108059af8e6")
 	)
 	(embedded_fonts no)
 )
